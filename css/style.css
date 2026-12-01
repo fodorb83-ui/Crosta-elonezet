@@ -583,3 +583,12 @@ body { font-size-adjust: ex-height 0.56; }
 .main-nav a, .main-nav > a { font-weight: 600; }
 .main-nav > a.is-current { font-weight: 700; }
 @media (max-width: 1380px) { .hero-char2 { width: 23.2%; right: 39%; bottom: -3%; } }
+/* Mobil lábléc: cím és elérhetőség egymás mellett, a nyitvatartással egy vonalban */
+@media (max-width: 760px) {
+  .footer-grid > div:nth-child(2) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; }
+  .footer-grid > div:nth-child(2) .f-title { grid-column: 1 / -1; }
+  .footer-grid > div:nth-child(2) p { margin: 0; }
+  .hours { grid-template-columns: 1fr 1fr; }
+  .footer-grid { gap: 26px; }
+}
+@media (max-width: 380px) { .footer-grid > div:nth-child(2) p, .hours { font-size: 13px; } }
