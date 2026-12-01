@@ -582,3 +582,4 @@ body { font-size-adjust: ex-height 0.56; }
 @media (max-width: 960px) { .hero-char2 { width: 23.2%; right: 39%; bottom: -3%; } }
 .main-nav a, .main-nav > a { font-weight: 600; }
 .main-nav > a.is-current { font-weight: 700; }
+@media (max-width: 1380px) { .hero-char2 { width: 23.2%; right: 39%; bottom: -3%; } }
