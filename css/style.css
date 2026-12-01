@@ -592,3 +592,12 @@ body { font-size-adjust: ex-height 0.56; }
   .footer-grid { gap: 26px; }
 }
 @media (max-width: 380px) { .footer-grid > div:nth-child(2) p, .hours { font-size: 13px; } }
+/* Tablet lábléc: egy sorban, alacsonyan */
+@media (min-width: 641px) and (max-width: 1100px) {
+  .site-footer { padding: 40px 0 22px; }
+  .footer-grid { grid-template-columns: auto 1fr 1.3fr auto; gap: 28px; }
+  .f-brand .logo { width: 130px; }
+  .f-title { margin-bottom: 10px; }
+  .footer-grid p { margin: 0 0 6px; }
+  .f-bottom { margin-top: 24px; }
+}
