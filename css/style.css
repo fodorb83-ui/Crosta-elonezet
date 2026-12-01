@@ -601,3 +601,15 @@ body { font-size-adjust: ex-height 0.56; }
   .footer-grid p { margin: 0 0 6px; }
   .f-bottom { margin-top: 24px; }
 }
+/* Mobil lábléc: alacsonyabb, kisebb logó, Kövess minket a logó mellett */
+@media (max-width: 640px) {
+  .site-footer { padding: 36px 0 22px; }
+  .footer-grid { grid-template-columns: 1fr auto; gap: 22px 16px; align-items: center; }
+  .footer-grid > .f-brand { grid-column: 1; grid-row: 1; }
+  .footer-grid > div:nth-child(4) { grid-column: 2; grid-row: 1; text-align: right; }
+  .footer-grid > div:nth-child(4) .f-social { justify-content: flex-end; }
+  .footer-grid > div:nth-child(2), .footer-grid > div:nth-child(3) { grid-column: 1 / -1; }
+  .f-brand .logo { width: 128px; }
+  .f-title { margin-bottom: 10px; }
+  .f-bottom { margin-top: 24px; }
+}
