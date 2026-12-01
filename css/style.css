@@ -577,3 +577,5 @@ body { font-size-adjust: ex-height 0.56; }
 .main-nav > a { white-space: nowrap; }
 @media (max-width: 1180px) and (min-width: 961px) { .main-nav { gap: 4px; } .main-nav > a { padding: 10px 8px; font-size: 13px; } }
 @media (max-width: 1060px) and (min-width: 961px) { .main-nav > a { padding: 10px 6px; font-size: 12.5px; } .cart-btn { padding: 9px 12px 9px 14px; font-size: 13px; } }
+@media (max-width: 960px) { .hero-char2 { right: 42%; bottom: -2%; width: 16%; } }
+@media (max-width: 760px) { .section-sub br { display: none; } }
