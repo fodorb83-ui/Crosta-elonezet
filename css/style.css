@@ -574,3 +574,6 @@ body { font-size-adjust: ex-height 0.56; }
 .cl-price { white-space: nowrap; }
 @media (max-width: 760px) { .cl-name { font-size: 14px; } .cl-price { font-size: 13px; } }
 .modal-box .hint + .btn { margin-top: 16px; }
+.main-nav > a { white-space: nowrap; }
+@media (max-width: 1180px) and (min-width: 961px) { .main-nav { gap: 4px; } .main-nav > a { padding: 10px 8px; font-size: 13px; } }
+@media (max-width: 1060px) and (min-width: 961px) { .main-nav > a { padding: 10px 6px; font-size: 12.5px; } .cart-btn { padding: 9px 12px 9px 14px; font-size: 13px; } }
